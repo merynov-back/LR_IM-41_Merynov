@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР4 Завдання 9 - валідація форми</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <a href="index.html">&larr; Назад</a>
+    <h1>Реєстрація користувача</h1>
+    <p>Поля з * обов'язкові</p>
+
+    <form id="regForm" class="reg-form" novalidate>
+      <label for="login">Логін *</label>
+      <input type="text" id="login">
+      <span class="error" data-for="login"></span>
+
+      <label for="age">Вік (ціле число) *</label>
+      <input type="text" id="age">
+      <span class="error" data-for="age"></span>
+
+      <label for="height">Зріст, м (дійсне число)</label>
+      <input type="text" id="height" placeholder="1.75">
+      <span class="error" data-for="height"></span>
+
+      <label for="birth">Дата народження (DD.MM.YYYY) *</label>
+      <input type="text" id="birth" placeholder="01.09.2005">
+      <span class="error" data-for="birth"></span>
+
+      <label for="pass">Пароль *</label>
+      <input type="password" id="pass">
+      <span class="error" data-for="pass"></span>
+
+      <label for="pass2">Повторіть пароль *</label>
+      <input type="password" id="pass2">
+      <span class="error" data-for="pass2"></span>
+
+      <button type="submit">Зареєструватися</button>
+      <p id="result"></p>
+    </form>
+  </div>
+  <script src="js/task9.js"></script>
+</body>
+</html>

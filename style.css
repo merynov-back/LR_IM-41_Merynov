@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6f8;
+  color: #222;
+  margin: 0;
+}
+
+.wrap {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #2f5d50;
+}
+
+h2 {
+  margin-top: 30px;
+  border-bottom: 2px solid #2f5d50;
+  padding-bottom: 5px;
+}
+
+h3 {
+  margin: 15px 0 8px;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button,
+.btn-link {
+  padding: 8px 14px;
+  background-color: #2f5d50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+button:hover,
+.btn-link:hover {
+  background-color: #244a40;
+}
+
+.live {
+  margin-top: 10px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+input {
+  padding: 7px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 350px;
+}
+
+.reg-form button {
+  margin-top: 10px;
+}
+
+.error {
+  color: #c62828;
+  font-size: 13px;
+  min-height: 15px;
+}
+
+.invalid {
+  border-color: #c62828;
+}
+
+#result {
+  color: #2f5d50;
+  font-weight: bold;
+}
