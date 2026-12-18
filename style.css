@@ -87,3 +87,49 @@ input {
   color: #2f5d50;
   font-weight: bold;
 }
+
+/* LR6 */
+.task {
+  margin-bottom: 20px;
+  padding: 0 15px 15px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+#place {
+  width: 200px;
+  height: 100px;
+  background-color: #4caf50;
+}
+
+#categories h2 {
+  margin-top: 10px;
+  font-size: 18px;
+  border: none;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.login-form button {
+  align-self: flex-start;
+}
+
+#boxes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 5px;
+  margin-top: 15px;
+}
